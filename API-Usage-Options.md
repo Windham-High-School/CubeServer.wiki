@@ -3,9 +3,10 @@ Regardless, here's how you can choose to send in your data from your microcontro
 These are the currently available options (likely to expand as time goes on), ranked from easiest to hardest:
 
 
-* Use the [pure-Python API wrapper](https://github.com/snorklerjoe/CubeServer-api-python)
-  * This option is for if you are using a *Raspberry Pi or a similar* computer _instead of_ a traditional microcontroller.
-  * (The primary use case for this API wrapper is actually testing purposes)
+* Use the [CircuitPython API wrapper](https://github.com/snorklerjoe/CubeServer-api-circuitpython)
+  * This should work with any wifi-equipped circuitpython microcontroller.
+* Use the [Arduino IDE API wrapper](https://github.com/snorklerjoe/CubeServer-api-arduino)
+  * This should enable you to use the Arduino IDE or PlatformIO to program ESP32 and ESP8266 microcontrollers
 * Implement your own means of using the API!
   * This option is available to those who are feeling ambitious. If you aren't satisfied with the above options and want to learn about what goes on under the hood of the API wrapper libraries, read on!
     This system uses what is called a [RESTful API](https://restfulapi.net/) (which is, admittedly, probably not perfectly RESTful).
