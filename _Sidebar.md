@@ -1,9 +1,5 @@
-# Getting Started
-Links to intro tutorials
+# Tutorials
 
-# For Beginners
-
-# For Advanced Users
 
 # Full Documentation
 
