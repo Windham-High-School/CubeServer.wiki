@@ -1,5 +1,5 @@
 # Tutorials
-
+[Getting Started](https://github.com/snorklerjoe/CubeServer/wiki/Getting-Started)
 
 # Full Documentation
 
