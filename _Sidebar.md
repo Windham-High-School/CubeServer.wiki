@@ -1,3 +1,6 @@
+# Home
+[Home](https://github.com/snorklerjoe/CubeServer/wiki)
+
 # Tutorials
 [Getting Started](https://github.com/snorklerjoe/CubeServer/wiki/Getting-Started)
 
