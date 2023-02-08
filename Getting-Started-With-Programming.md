@@ -32,4 +32,4 @@ It is critical that you do not share this link with anyone outside your team in 
 This will download a ZIP file- extract its contents onto the `CIRCUITPY` drive of your ESP32 microcontroller.
 
 Edit the file `code.py` to change the main code.
-Some examples can be found.
+Some examples can be found in the sidebar under Snippets.
