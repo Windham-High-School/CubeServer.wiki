@@ -4,7 +4,5 @@
 # Tutorials
 [Getting Started](https://github.com/snorklerjoe/CubeServer/wiki/Getting-Started)
 
-# Full Documentation
-
-# Behind-the-Scenes Development
-Links to code docs
+# Helpful Code Snippets
+[Server Stuff](https://github.com/Windham-High-School/CubeServer/wiki/CubeServer-Snippets)
