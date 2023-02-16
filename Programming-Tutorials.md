@@ -12,13 +12,16 @@
 
       **Do not unplug anything until the lights are _done_ flashing**
 
-2. **Open the development environment** :man_technologist: 
-    - Go to <https://urfdvw.github.io/CircuitPython-online-IDE/>.
-    - Follow the steps on the screen. :eyes: 
-    - This will allow you to write code all from your web browser :spider_web: :laughing:
-    - The main code is all in the file `code.py`.
+2. **Open the serial terminal to access the Repl** :man_technologist: 
+    - Go to <https://googlechromelabs.github.io/serial-terminal/>.
+    - Click "Connect" and "Feather ESP32". :eyes:
+    - This will allow you to test lines of code (without saving anything) and see the output of your code.
 
-3. **Enlighten Yourself** :brain: :leafy_green: 
+3. **Open the "CIRCUITPY" drive in Finder and use Moped Text Editor to make your code**
+    - The main code is all in the file `code.py`.
+    - It will run the code (see the serial terminal) when you save it.
+
+4. **Enlighten Yourself** :brain: :leafy_green: 
     - Go here: <https://learn.adafruit.com/adafruit-esp32-s3-feather/overview> :thinking:
 
       This page talks about the microcontroller _you_ will be using. :book: 
@@ -36,6 +39,8 @@
       Check out more of Adafruit's guides for more information and inspiration!
 
       <https://learn.adafruit.com/adafruit-esp32-s3-feather/digital-input>
+
+      <https://learn.adafruit.com/adafruit-esp32-s2-feather/capacitive-touch>
 
       <https://learn.adafruit.com/adafruit-esp32-s3-feather/neopixel-led>
 
