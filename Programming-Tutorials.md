@@ -38,8 +38,6 @@
 
       Check out more of Adafruit's guides for more information and inspiration!
 
-      <https://learn.adafruit.com/adafruit-esp32-s3-feather/digital-input>
-
       <https://learn.adafruit.com/adafruit-esp32-s2-feather/capacitive-touch>
 
       <https://learn.adafruit.com/adafruit-esp32-s3-feather/neopixel-led>
