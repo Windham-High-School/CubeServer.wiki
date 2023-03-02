@@ -24,7 +24,8 @@ from cubeserver_common import configure_db
 configure_db()
 ```
 
-Make the database modifications necessary- _Don't forget to save!!!_
+Make the database modifications necessary- _Don't forget to save if necessary!!!_
+Changes made using `PyMongoModel.collection` will be committed immediately with no reversibility.
 
 Hit `CTRL-D` when finished.
 
