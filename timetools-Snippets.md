@@ -24,6 +24,6 @@ print(elapsed_time)
 Find minutes since hour:
 ``` Python
 current_time = timetools.Time.now()
-min_since_hr = int(current_time % timetools.TimeUnit.MINUTE)
+min_since_hr = int((current_time % timetools.TimeUnit.HOUR) // timetools.TimeUnit.MINUTE)
 print(min_since_hr)
 ```
