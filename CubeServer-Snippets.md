@@ -18,12 +18,12 @@ connection = Connection()
 This connects to the server over WiFi and immediately starts using a lot of power.
 To close this connection when unnecessary, use the following snippet:
 ``` python
-connection.close_wifi()
+connection.close()
 ```
 
-Once the WiFi connection is closed, we will have to re-open it before doing anything:
+Once the WiFi connection is closed, we will have to re-open it before doing anything, just as we opened it in the first place:
 ``` python
-connection.connect_wifi()
+connection = Connection()
 ```
 
 ## Code Updates
