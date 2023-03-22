@@ -12,3 +12,5 @@
 
 # Helpful Code Snippets
 [Server Stuff](https://github.com/Windham-High-School/CubeServer/wiki/CubeServer-Snippets)
+
+[Server Stuff](https://github.com/Windham-High-School/CubeServer/wiki/timetools-Snippets)
