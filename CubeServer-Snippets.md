@@ -103,6 +103,6 @@ This gives your code access to the current time (as the [epoch time or unix time
 
 ``` python
 status = connection.get_status()
-print(f"Current UNIX Timestamp: {status.unix_time}")
+print(f"Current time: {status.time}")
 print(f"Current Score: {status.score}")
 ```
