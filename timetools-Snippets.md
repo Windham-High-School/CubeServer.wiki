@@ -32,7 +32,11 @@ end_time = timetools.Time.now()
 elapsed_time = end_time - start_time
 
 # Print the elapsed time in seconds
-print(f"Elapsed time: {elapsed_time:.2f} seconds")
+print(f"Elapsed time: {int(elapsed_time)} seconds")
+
+# Note: we use int(elapsed_time) to turn the time difference into an integer.
+# Using int() on a Time object gives you an integer number of seconds that represents
+# that Time object.
 ```
 
 Finding the number of minutes past the hour
