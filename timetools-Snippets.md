@@ -57,11 +57,14 @@ Calculating the number of minutes left until a given time
 ```Python
 from servercom import timetools
 
-# Define the target time
-target_time = timetools.Time.from_hms(13, 30, 0)  # 1:30 PM
-
 # Get the current time
 current_time = timetools.Time.now()
+
+# Get a time that represents midnight (00:00 army time) this morning:
+midnight = current_time // timetools.TimeUnit.DAY
+
+# Define the target time
+target_time = midnight.offset(hours=13, minutes=30) # 13:30 or 1:30 PM
 
 # Calculate the minutes left until the target time
 minutes_left = int((target_time - current_time) // timetools.TimeUnit.MINUTE)
