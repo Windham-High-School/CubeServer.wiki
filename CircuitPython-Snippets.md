@@ -1,5 +1,60 @@
 # Programming in CircuitPython
 
+## Variables:
+In programming, variables are used to store and manipulate data. A variable is like a container that holds a value. You can give a variable a name, and assign a value to it using the assignment operator (=). Once you've assigned a value to a variable, you can refer to that value by using the variable name.
+
+Here's an example of how you might use variables in Python code:
+
+```python
+# Declare two variables and assign values to them
+x = 5
+y = 3
+
+# Use the variables in an arithmetic operation
+result = x + y
+
+# Print the result
+print(result)  # Output: 8
+```
+In this example, we declare two variables (x and y) and assign values to them. We then use those variables in an arithmetic operation to calculate a new value (result). Finally, we print the value of result to the console using the print() function.
+
+## Mathematical Operators:
+In Python, mathematical operators are used to perform arithmetic operations on numeric values. Here are some of the commonly used mathematical operators in Python:
+```
+ Addition (+): Adds two values together
+ Subtraction (-): Subtracts one value from another
+ Multiplication (*): Multiplies two values together
+ Division (/): Divides one value by another
+ Modulo (%): Divides one value by another and returns the remainder
+ Exponentiation (**): Raises one value to the power of another
+```
+Here's an example of how you might use some of these operators in Python code:
+
+```python
+x = 5
+y = 3
+
+# Addition
+result = x + y
+print(result)  # Output: 8
+
+# Multiplication
+result = x * y
+print(result)  # Output: 15
+
+# Division
+result = x / y
+print(result)  # Output: 1.6666666666666667
+
+# Modulo
+result = x % y
+print(result)  # Output: 2
+
+# Exponentiation
+result = x ** y
+print(result)  # Output: 125
+```
+
 ## Imports
 In Python, import statements are used to bring in functionality from other modules or libraries. For example, if you want to use the math module to perform mathematical operations, you can import it like this:
 
