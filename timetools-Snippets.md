@@ -65,10 +65,10 @@ midnight = current_time.floor(timetools.TimeUnit.DAY)
 target_time = midnight.offset(hours=13, minutes=30) # 13:30 or 1:30 PM
 
 # Calculate the minutes left until the target time
-minutes_left = int((target_time - current_time) // timetools.TimeUnit.MINUTE)
+minutes_left = int((current_time - target_time) // timetools.TimeUnit.MINUTE)
 
 # Print the minutes left until the target time
-print(f"{minutes_left} minutes until {target_time}")
+print(f"{minutes_left} minutes until 13:30 UTC")
 ```
 
 Calculating the number of minutes until the next half-hour
