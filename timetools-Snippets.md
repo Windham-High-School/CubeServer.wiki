@@ -7,7 +7,7 @@ Make sure you've synced time with the server and imported the proper library as 
 
 Getting the current time
 ```Python
-import timetools
+from servercom import timetools
 
 # Get the current time
 current_time = timetools.Time.now()
@@ -18,7 +18,7 @@ print(current_time)
 
 Calculating elapsed time
 ```Python
-import timetools
+from servercom import timetools
 
 # Record the start time
 start_time = timetools.Time.now()
@@ -37,7 +37,7 @@ print(f"Elapsed time: {elapsed_time:.2f} seconds")
 
 Finding the number of minutes past the hour
 ```Python
-import timetools
+from servercom import timetools
 
 # Get the current time
 current_time = timetools.Time.now()
@@ -51,7 +51,7 @@ print(f"{minutes_past_hour} minutes past the hour")
 
 Calculating the number of minutes left until a given time
 ```Python
-import timetools
+from servercom import timetools
 
 # Define the target time
 target_time = timetools.Time.from_hms(13, 30, 0)  # 1:30 PM
@@ -68,7 +68,7 @@ print(f"{minutes_left} minutes until {target_time}")
 
 Calculating the number of minutes until the next half-hour
 ```Python
-import timetools
+from servercom import timetools
 
 # Get the current time
 current_time = timetools.Time.now()
