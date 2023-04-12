@@ -146,3 +146,23 @@ sum = add_numbers(3, 4)
 print(sum) # Output: 7
 ```
 In this example, the add_numbers function takes two arguments (x and y) and returns their sum. The sum variable is assigned the value returned by the function when called with arguments 3 and 4.
+
+## F-Strings
+Python f-strings (short for formatted string literals) provide a concise and convenient way to embed expressions inside string literals. An f-string is created by prefixing a string with the letter f or F, and then embedding expressions inside curly braces {} within the string. When the string is evaluated, the expressions inside the curly braces are replaced with their corresponding values.
+
+Here's an example of how you might use an f-string in Python code:
+
+```python
+name = "Alice"
+age = 25
+height = 1.65
+
+# Create an f-string that includes variables
+greeting = f"My name is {name}, and I'm {age} years old. My height is {height:.2f} meters."
+print(greeting)  # Output: "My name is Alice, and I'm 25 years old. My height is 1.65 meters."
+```
+In this example, we create an f-string called greeting that includes variables for name, age, and height. We use curly braces {} to embed the variables in the string, and we also use a format specifier :.2f to format the height variable as a float with two decimal places.
+
+Note that in Python there are two main ways of storing numbers in a variable- ints and floats. An int (short for integer) is just a number without a decimal. A float can have a decimal in it. Either can be positive, negative, or zero.
+
+F-strings are a powerful tool for creating formatted strings in Python, and they are especially useful when you need to include variables or expressions in your strings. They can also make your code easier to read and maintain by reducing the amount of concatenation and formatting code that you need to write.
