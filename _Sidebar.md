@@ -9,6 +9,6 @@
 
 
 # Tutorials
-
+*[Python Programming](https://github.com/Windham-High-School/CubeServer/wiki/Python-Snippets)*
 # Helpful Code Snippets
 [Server Stuff](https://github.com/Windham-High-School/CubeServer/wiki/CubeServer-Snippets) | [Timing Stuff](https://github.com/Windham-High-School/CubeServer/wiki/timetools-Snippets) | [Hardware Stuff](https://github.com/Windham-High-School/CubeServer/wiki/Hardware-Snippets)
