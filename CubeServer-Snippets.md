@@ -54,6 +54,20 @@ press = 32.0
 connection.post(Pressure(press))
 ```
 
+Beacon Challenge values- to be sent directly to the server for points as a response to something from a beacon message
+``` python
+connection.post(BeaconChallenge("Some text received from the beacon"))
+```
+
+Battery Level
+``` python
+current_voltage = 2.9
+full_voltage = 3.1
+
+fraction = current_voltage / full_voltage
+connection.post(BatteryLevel(fraction * 100)) # Post percentage
+```
+
 ## Emails
 Your cube can also send private emails home to all members of your team. There is a limited number of these messages that can be sent per day.
 
