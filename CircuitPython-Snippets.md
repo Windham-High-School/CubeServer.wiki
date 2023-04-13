@@ -1,5 +1,8 @@
 # Programming in CircuitPython
 
+The following guide walks through a handful of features of the language of Python. If you are not yet familiar with Python (the programming language upon which CircuitPython is heavily based), this is the guide for you!
+I would encourage you to try running the snippets here to familiarize yourself with the language, especially if anything seems confusing.
+
 ## Variables:
 In programming, variables are used to store and manipulate data. A variable is like a container that holds a value. You can give a variable a name, and assign a value to it using the assignment operator (=). Once you've assigned a value to a variable, you can refer to that value by using the variable name.
 
@@ -157,8 +160,14 @@ while True:
 print("This statement will never print")
 ```
 
+Alternatively, a `while False` loop will never execute, because the boolean expression of `False` is, by definition, `False`.
+```python
+while False:
+    print("You will never see this")
+print("Hello!")
+```
 
-
+Here is an example of a more complicated while loop where we use a variable:
 ```python
 x = 0
 while x < 10:
