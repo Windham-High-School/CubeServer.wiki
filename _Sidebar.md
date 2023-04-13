@@ -13,5 +13,5 @@
 # Helpful Code Snippets
 [Server Stuff](https://github.com/Windham-High-School/CubeServer/wiki/CubeServer-Snippets) | [Timing Stuff](https://github.com/Windham-High-School/CubeServer/wiki/timetools-Snippets) | [Hardware Stuff](https://github.com/Windham-High-School/CubeServer/wiki/Hardware-Snippets)
 
-
-[Multitasking](https://learn.adafruit.com/cooperative-multitasking-in-circuitpython-with-asyncio/overview)
+# Adafruit Tutorials:
+[Multitasking](https://learn.adafruit.com/cooperative-multitasking-in-circuitpython-with-asyncio/overview) | [Power Optimization and Sleep](https://learn.adafruit.com/deep-sleep-with-circuitpython/overview)
