@@ -3,6 +3,10 @@ _Note: Remember all times are ultimately stored as their respective unix timesta
 
 Make sure you've synced time with the server and imported the proper library as per the servercom snippets!
 
+**All of these examples assume that somewhere you run `sync_time`**
+
+------------------------------------------------------------------------------
+
 Getting the current time
 ```Python
 from servercom import timetools
@@ -86,4 +90,20 @@ minutes_until_half_hour = (30 - minutes_past_hour % 30) % 30
 
 # Print the minutes until the next half-hour
 print(f"{minutes_until_half_hour} minutes until the next half-hour")
+```
+
+Going into deep sleep for 30 minutes (See [this tutorial](https://learn.adafruit.com/deep-sleep-with-circuitpython/alarms-and-sleep))
+```Python
+import alarm
+from servercom import timetools
+
+# Get the current time
+current_time = timetools.Time.now()
+
+# Represents a time 30 minutes from now:
+wake_time = current_time.offset(minutes=30)
+
+time_alarm = alarm.time.TimeAlarm(monotonic_time=wake_time.monotonic)
+# Exit the program, and then deep sleep until the alarm wakes us.
+alarm.exit_and_deep_sleep_until_alarms(time_alarm)
 ```
