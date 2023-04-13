@@ -18,6 +18,37 @@ print(result)  # Output: 8
 ```
 In this example, we declare two variables (x and y) and assign values to them. We then use those variables in an arithmetic operation to calculate a new value (result). Finally, we print the value of result to the console using the print() function.
 
+## The Print Statement
+
+The print() statement is a built-in function in Python that allows you to display output on the screen of your computer. You can view this output or test it using the [serial terminal](https://googlechromelabs.github.io/serial-terminal/). You can use the print() statement to display strings, numbers, and other types of data.
+
+Here's an example of how you might use the print() statement to display a message on the screen:
+
+```python
+print("Hello, world!")
+```
+In this example, we use the print() statement to display the message "Hello, world!" on the screen. The message is enclosed in quotation marks to indicate that it is a string.
+
+You can also use the print() statement to display the values of variables. For example:
+
+```python
+x = 42
+print("The value of x is:", x)
+```
+In this example, we declare a variable x with the value 42, and then use the print() statement to display a message along with the value of x. The message and the value of x are separated by a comma, which tells Python to print them both on the same line.
+
+You can use the print() statement to display multiple values by separating them with commas. For example:
+
+```python
+x = 3
+y = 4
+print("The values of x and y are:", x, y)
+```
+In this example, we declare two variables x and y, and then use the print() statement to display a message along with the values of x and y.
+
+The print() statement is a fundamental tool for debugging and testing your code. By using the print() statement, you can display the values of variables, the results of calculations, and other types of data, which can help you to understand how your code is working and identify any errors or bugs.
+
+
 ## Mathematical Operators:
 In Python, mathematical operators are used to perform arithmetic operations on numeric values. Here are some of the commonly used mathematical operators in Python:
 ```
@@ -84,6 +115,21 @@ Here are some common boolean operators in Python:
  >= (greater than or equal to)
 ```
 
+With boolean expressions, you can also use boolean operators, like `and`, `or`, and `not`.
+
+Here is an example of printing boolean expressions to see their values:
+```Python
+print(True)   # Prints `True`
+print(False)  # False
+print(2 > 3)  # False
+
+# Using some boolean operators:
+print(not True)         # False
+print(not False)        # True
+print(not 2 > 3)        # True
+print(2 > 3 or 1 > 0)   # True
+print(2 > 3 and 1 > 0)  # False
+```
 
 Here's an example of using a boolean expression in a program:
 
@@ -97,7 +143,21 @@ else:
 ```
 
 ## While Loops
-A while loop is used to repeat a block of code as long as a certain condition is true. Here's an example of a while loop:
+A while loop is used to repeat a block of code as long as a certain condition is true.
+
+To create a while loop, use the `while` statement, followed by a boolean expression and a `:`.
+The code that you want to be looped should follow directly after, indented. As soon as something is not indented, it is not considered part of the while loop and thus will not execute until the while loop exits.
+
+The simplest type of while loop is the forever loop or the "while True" loop:
+```Python
+while True:
+    print("I'm gonna print this forever and ever")
+# This will never get to this point in the program, since
+# the loop will never exit. It will loop forever.
+print("This statement will never print")
+```
+
+
 
 ```python
 x = 0
