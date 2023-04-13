@@ -1,6 +1,6 @@
 **[Home](https://github.com/snorklerjoe/CubeServer/wiki)** | **[Programming Tutorial](https://github.com/snorklerjoe/CubeServer/wiki/Programming-Tutorials)** | **[2-16 Example Code](https://github.com/Windham-High-School/CubeServer/wiki/2-16-Program-Examples)**
 
-
+[Serial Terminal](https://googlechromelabs.github.io/serial-terminal/)
 
 
 ---------------------------------------------------
