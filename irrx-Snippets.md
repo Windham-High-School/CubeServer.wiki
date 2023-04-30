@@ -8,6 +8,6 @@ message = irrx.receive()  # Times out after 10 seconds by default
 if message:
     print(message.division)
     print(message.text)
-else:
+else: # or "if message is None:"
     print("Timed out.")
 ```
