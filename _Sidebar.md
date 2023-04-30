@@ -13,7 +13,7 @@
 # Helpful Code Snippets
 [Server Stuff](https://github.com/Windham-High-School/CubeServer/wiki/CubeServer-Snippets) | [Timing Stuff](https://github.com/Windham-High-School/CubeServer/wiki/timetools-Snippets) | [Hardware Stuff](https://github.com/Windham-High-School/CubeServer/wiki/Hardware-Snippets)
 
-[IR Rx Stuff](https://github.com/Windham-High-School/CubeServer/wiki/irrx-Snippets) | [Timeout Stuff](https://github.com/Windham-High-School/CubeServer/wiki/timeout-Snippets)
+[IR Rx Stuff](https://github.com/Windham-High-School/CubeServer/wiki/irrx-Snippets) | [Timeout/Watchdog Stuff](https://github.com/Windham-High-School/CubeServer/wiki/timeout-Snippets)
 
 
 # Adafruit Tutorials:
