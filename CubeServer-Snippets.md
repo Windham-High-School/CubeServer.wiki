@@ -26,6 +26,11 @@ Once the WiFi connection is closed, we will have to re-open it before doing anyt
 connection = Connection()
 ```
 
+If you need the time for anything (you do)- run this occasionally
+``` python
+connection.sync_time()
+```
+
 ## Code Updates
 You'll want to occasionally poll the server in case you wish to update the code on your cube remotely.
 
