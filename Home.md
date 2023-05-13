@@ -1,3 +1,3 @@
 Welcome to the CubeServer wiki!
 
-This is still under active development, so if something is not here or not working, check tomorrow!
+This is still under active development and should be far better in coming years!
