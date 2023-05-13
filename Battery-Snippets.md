@@ -43,6 +43,18 @@ Print the current battery voltage to the terminal:
 print(voltage_sensor.cell_voltage)
 ```
 
+## Posting the Battery Voltage
+
+Importing the `BatteryLevel` `DataPoint` subclass...
+```python
+from servercom import BatteryLevel
+```
+
+Assuming `connection` is a properly initialized `servercom.Connection()` instance and `voltage_sensor` is initialized as described above...
+```python
+connection.post(BatteryLevel(voltage_sensor.cell_voltage))
+```
+
 # Voltage to Percentage
 
 The `adafruit_lc709203f` library has a feature for estimating the percent capacity remaining for lithium batteries, but it is not intended for doing these calculations for alkaline AA batteries such as the ones we are using. Keep in mind that you are using three cells
